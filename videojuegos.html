@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Videojuegos e Inteligencia Artificial</title>
+    <style>
+        body {
+            background-image: url('image/15.jpg');
+            margin: 20px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            margin-top: 20px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        p {
+            margin: 15px 0;
+            text-align: justify;
+            font-size: 16px;
+        }
+        
+        .close-btn {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background-color 0.3s;
+        }
+        
+        .close-btn:hover {
+            background-color: #cc0000;
+        }
+        
+        .main-title {
+            color: navy;
+            font-size: 42px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .centered-image {
+            text-align: center;
+            margin: 25px 0;
+        }
+        
+        .centered-image img {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 5px solid white;
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .content-section {
+            margin: 30px 0;
+            padding: 20px;
+            border-left: 4px solid #2c3e50;
+            background-color: #f8f9fa;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .future-section {
+            background-color: #e8f4f8;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 35px 0;
+            border: 1px dashed #3498db;
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            background-color: #fff8e1;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        
+        .timeline {
+            position: relative;
+            margin: 30px 0;
+            padding-left: 30px;
+            border-left: 3px solid #3498db;
+        }
+        
+        .timeline-item {
+            margin-bottom: 30px;
+            position: relative;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background: #3498db;
+            border-radius: 50%;
+            left: -39px;
+            top: 5px;
+        }
+        
+        .timeline-year {
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+        
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .game-card {
+            background-color: #f0f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .game-card h4 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 1px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .main-title {
+                font-size: 32px;
+            }
+            
+            .close-btn {
+                top: 15px;
+                right: 15px;
+            }
+            
+            .game-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+        
+        <h1 class="main-title">VIDEOJUEGOS</h1>
+        
+        <div class="centered-image">
+            <img src="https://s3-us-west-2.amazonaws.com/bfxpublicos/salesupblog/100008032822.png" alt="Inteligencia Artificial en Videojuegos" width="600" height="400">
+        </div>
+        
+        <div class="highlight">
+            <p>Los videojuegos son una de las aplicaciones más extendidas de la inteligencia artificial. Los algoritmos de IA permiten que personajes, entornos o historias evolucionen de acuerdo con el comportamiento del jugador, creando situaciones que son siempre nuevas e impredecibles.</p>
+        </div>
+
+        <div class="content-section">
+            <p>Entre los juegos que hacen un uso extensivo de la inteligencia artificial, los oponentes virtuales de un jugador en una partida tienen importantes ventajas sobre los jugadores humanos, como la capacidad de realizar múltiples tareas y reaccionar con una velocidad inhumana. De hecho, en algunos juegos, los diseñadores de IA han tenido que reducir deliberadamente la capacidad de una IA para mejorar la experiencia de los jugadores de carne y hueso.</p>
+
+            <p>Durante la «época dorada de los videojuegos arcade», la idea de oponentes de IA se popularizó en gran medida en forma de niveles de dificultad graduados, patrones de movimiento distintos y eventos en el juego que dependían de la participación del jugador. Los juegos modernos a menudo implementan técnicas existentes, como la búsqueda de caminos y los árboles de decisión, para guiar las acciones de los NPC. La IA se utiliza a menudo en mecanismos que no son inmediatamente visibles para el usuario, como la extracción de datos y la generación de contenido procedimental.</p>
+            
+            <p>Uno de los ejemplos más infames de esta tecnología NPC y niveles de dificultad graduales se puede encontrar en el juego «Punch-Out!!». A diferencia de lo que se podría pensar, la IA en los videojuegos no se enfoca en desarrollar una inteligencia artificial completa capaz de pasar el test de Turing y simular una mente humana. En su lugar, se centra en crear comportamientos específicos y realistas para los personajes no jugadores.</p>
+        </div>
+
+        <div class="content-section">
+            <h3 class="section-title">Historia</h3>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1951-1952</div>
+                    <p>Uno de los primeros ejemplos de IA es el juego computarizado Nim, creado en 1951 y publicado en 1952. A pesar haber sido tecnología avanzada para su época, 20 años antes, el juego de arcade «Pong», tenía la forma de una caja relativamente pequeña y podía ganar regularmente incluso contra jugadores altamente hábiles.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">1951</div>
+                    <p>Utilizando la máquina Ferranti Mark 1 de la Universidad de Mánchester, Christopher Strachey programó un juego de damas y Dietrich Prinz programó uno para ajedrez. Estos estuvieron entre los primeros programas de computadora jamás escritos.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">Mediados de los 50's - principios de los 60's</div>
+                    <p>El programa de damas de Arthur Samuel, desarrollado a mediados de los años 50 y principios de los 60, finalmente alcanzó la habilidad suficiente para desafiar a un aficionado experto.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">1997</div>
+                    <p>El trabajo en damas y ajedrez culminaría con la derrota de Garry Kasparov por la computadora Deep Blue de IBM en 1997.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">Décadas de 1960 y 1970</div>
+                    <p>Los primeros videojuegos desarrollados en las décadas de 1960 y 1970, como Spacewar!, Pong y Gotcha (1973), fueron juegos implementados con lógica discreta y basados estrictamente en la competencia entre dos jugadores, sin inteligencia artificial.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">1974</div>
+                    <p>Los juegos que presentaban un modo para un jugador con enemigos comenzaron a aparecer en la década de 1970. Los primeros juegos notables para salas de juegos aparecieron en 1974: Speed Race de Taito (juego de carreras) y Qwak y Pursuit de Atari (juego de disparos con pistola de luz y simulador de combate aéreo respectivamente).</p>
+                </div>
+            </div>
+
+            <p>Fue durante la «época dorada de los videojuegos arcade» que la idea de oponentes con inteligencia artificial se popularizó ampliamente, gracias al éxito de Space Invaders (1978), que presentaba un nivel de dificultad creciente, patrones de movimiento distintos y eventos dentro del juego basados en funciones hash generadas a partir de las acciones del jugador.</p>
+
+            <div class="game-grid">
+                <div class="game-card">
+                    <h4>Galaxian (1979)</h4>
+                    <p>Presentó movimientos enemigos más complejos y variados, incluyendo maniobras individuales de enemigos que se salían de la formación.</p>
+                </div>
+                
+                <div class="game-card">
+                    <h4>Pac-Man (1980)</h4>
+                    <p>Introdujo patrones de inteligencia artificial en los juegos de laberintos, con la peculiaridad adicional de diferentes personalidades para cada enemigo.</p>
+                </div>
+                
+                <div class="game-card">
+                    <h4>Karate Champ (1984)</h4>
+                    <p>Introdujo patrones de inteligencia artificial en los juegos de lucha.</p>
+                </div>
+                
+                <div class="game-card">
+                    <h4>First Queen (1988)</h4>
+                    <p>Fue un juego de rol de acción táctica que presentaba personajes que podían ser controlados por la IA de la computadora para seguir al líder.</p>
+                </div>
+                
+                <div class="game-card">
+                    <h4>Dragon Quest IV (1990)</h4>
+                    <p>Introdujo un sistema de «tácticas» que permitía al jugador ajustar las rutinas de inteligencia artificial de los NPC durante la batalla.</p>
+                </div>
+                
+                <div class="game-card">
+                    <h4>Secret of Mana (1993)</h4>
+                    <p>Presentó el concepto de ajustar las rutinas de IA en el género de acción RPG.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h3 class="section-title">Videojuegos Modernos</h3>
+
+            <p>Los algoritmos heurísticos/de IA de juegos se utilizan en una amplia variedad de campos bastante dispares dentro de un juego. El más conocido es el control de cualquier NPC del juego, aunque el «scripting» (árbol de decisiones) es actualmente el medio de control más común.</p>
+
+            <p>Estos árboles de decisiones escritos a mano a menudo resultan en «estupidez artificial», como comportamientos repetitivos, pérdida de inmersión o comportamientos anormales en situaciones que los desarrolladores no planearon.</p>
+
+            <p>La búsqueda de camino, otro uso común de la IA, es muy utilizada en juegos de estrategia en tiempo real. La búsqueda de camino es el método para determinar cómo llevar un personaje no jugable (NPC) de un punto a otro en un mapa, teniendo en cuenta el terreno, los obstáculos y posiblemente la «niebla de guerra».</p>
+
+            <p>Los videojuegos comerciales suelen utilizar un "buscador de caminos basado en cuadrícula" rápido y simple, en el que el terreno se mapea en una cuadrícula rígida de cuadrados uniformes y se aplica un algoritmo de búsqueda de caminos como A* o IDA* a la cuadrícula.</p>
+
+            <p>En lugar de simplemente una cuadrícula rígida, algunos juegos usan polígonos irregulares y ensamblan una malla de navegación a partir de las áreas del mapa hacia las que los NPC pueden caminar.</p>
+
+            <p>Como tercer método, a veces resulta conveniente para los desarrolladores seleccionar manualmente «puntos de ruta» que los personajes no jugables (NPCs) deben utilizar para navegar; el costo es que dichos puntos de ruta pueden crear movimientos de aspecto artificial.</p>
+
+            <p>Además, los puntos de ruta tienden a funcionar peor que las mallas de navegación en entornos complejos. La navegación en juegos de estrategia dinámica con un gran número de unidades, como Age of Empires (1997) o Civilization V (2010), a menudo funciona mal; Las unidades a menudo se interponen en el camino de otras unidades.</p>
+        </div>
+
+        <div class="content-section">
+            <h3 class="section-title">Generación de contenido procedimental</h3>
+
+            <p>La generación de contenido procedimental (PCG) es una técnica de inteligencia artificial para crear contenido dentro del juego de forma autónoma a través de algoritmos con una mínima participación de los diseñadores. El PCG se utiliza típicamente para generar dinámicamente características del juego como niveles, diálogos de NPCs y sonidos. Los desarrolladores ingresan parámetros específicos para guiar a los algoritmos en la creación de contenido. El PCG ofrece numerosas ventajas tanto desde el punto de vista del desarrollo como de la experiencia del jugador.</p>
+
+            <p>Los estudios de juegos pueden gastar menos dinero en artistas y ahorrar tiempo en producción. Los jugadores disfrutan de una experiencia nueva y higamente reproducible, ya que el juego genera contenido nuevo cada vez que juegan. El PCG permite que el contenido del juego se adapte en tiempo real a las acciones del jugador.</p>
+        </div>
+
+        <div class="future-section">
+            <h3 class="section-title">Avances en IA y el Futuro de los Videojuegos</h3>
+            
+            <p>Los avances recientes en IA para videojuegos han llevado a comportamientos más complejos y adaptativos en personajes no jugables (NPC). Por ejemplo, los sistemas de IA ahora utilizan técnicas sofisticadas como árboles de decisión y máquinas de estado para mejorar las interacciones y el realismo de los NPC.</p>
+            
+            <p>Los avances recientes en IA para videojuegos también se han centrado en mejorar los comportamientos dinámicos y adaptativos de los NPC. Por ejemplo, una investigación reciente ha explorado el uso de redes neuronales complejas para permitir que los NPC aprendan y adapten su comportamiento en función de las acciones del jugador, mejorando la experiencia de juego general.</p>
+            
+            <p>El futuro de la IA en videojuegos apunta hacia sistemas aún más sofisticados que puedan crear experiencias verdaderamente únicas para cada jugador. Se espera que la IA pueda generar narrativas dinámicas que se adapten a las decisiones del jugador, crear mundos virtuales más creíbles y personajes no jugables con comportamientos casi humanos.</p>
+            
+            <p>La integración de machine learning y técnicas de deep learning permitirá que los NPC aprendan de las tácticas de los jugadores y desarrollen contraestrategias en tiempo real, creando desafíos más orgánicos y menos predecibles.</p>
+            
+            <p>Además, la IA generativa promete revolucionar la creación de contenido, permitiendo la generación de texturas, modelos 3D, música y diálogos de manera procedural pero con calidad comparable al trabajo humano, reduciendo los costos de desarrollo y permitiendo experiencias más diversas.</p>
+        </div>
+    </div>
+
+    <script>
+        function redirectToHomepage() {
+            // Redirige a la página principal
+            window.location.href = '';
+        }
+    </script>
+</body>
+</html>

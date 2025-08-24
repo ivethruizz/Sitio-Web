@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas de Recomendación</title>
+    <style>
+        body {
+            background-image: url('image/15.jpg');
+            margin: 20px;
+            padding: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            margin-top: 20px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+        
+        p {
+            margin: 15px 0;
+            text-align: justify;
+            font-size: 16px;
+        }
+        
+        .close-btn {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            background-color: #ff4444;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 20px;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            transition: background-color 0.3s;
+        }
+        
+        .close-btn:hover {
+            background-color: #cc0000;
+        }
+        
+        .main-title {
+            color: navy;
+            font-size: 42px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+            padding-bottom: 15px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .centered-image {
+            text-align: center;
+            margin: 25px 0;
+        }
+        
+        .centered-image img {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            border: 5px solid white;
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .content-section {
+            margin: 30px 0;
+            padding: 20px;
+            border-left: 4px solid #2c3e50;
+            background-color: #f8f9fa;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .future-section {
+            background-color: #e8f4f8;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 35px 0;
+            border: 1px dashed #3498db;
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .highlight {
+            background-color: #fff8e1;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #ffc107;
+            margin: 20px 0;
+        }
+        
+        .data-collection {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .data-card {
+            background-color: #f0f7ff;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .data-card h4 {
+            color: #2c3e50;
+            margin-top: 0;
+            border-bottom: 1px solid #3498db;
+            padding-bottom: 10px;
+        }
+        
+        .data-card ul {
+            padding-left: 20px;
+        }
+        
+        .data-card li {
+            margin-bottom: 8px;
+        }
+        
+        .algorithm-section {
+            background-color: #e8f5e9;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #4caf50;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .main-title {
+                font-size: 32px;
+            }
+            
+            .close-btn {
+                top: 15px;
+                right: 15px;
+            }
+            
+            .data-collection {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+   
+        <h1 class="main-title">SISTEMAS DE RECOMENDACIÓN</h1>
+        
+        <div class="centered-image">
+            <img src="https://iaenlavidacotidiana.com/wp-content/uploads/2023/12/persona-usando-una-herramienta-de-inteligencia-artificial-en-el-trabajo.jpg" alt="Sistemas de Recomendación" width="600" height="400">
+        </div>
+        
+        <div class="highlight">
+            <p>Los sistemas de recomendación forman parte de un sistema de filtrado de información, los cuales presentan distintos tipos de temas o ítems de información (películas, música, libros, noticias, imágenes, páginas web, regalos, etc.) que son del interés de un usuario en particular.</p>
+        </div>
+
+        <div class="content-section">
+            <p>Generalmente, un sistema recomendador compara el perfil del usuario con algunas características de referencia de los temas, y busca predecir el baremo o ponderación que el usuario le daría a un ítem que aún el sistema no ha considerado. Estas características pueden basarse en la relación o acercamiento del usuario con el tema o en el ambiente social del mismo usuario.</p>
+        </div>
+
+        <div class="content-section">
+            <h3 class="section-title">Recolección de Datos</h3>
+            
+            <div class="data-collection">
+                <div class="data-card">
+                    <h4>Recolección Explícita</h4>
+                    <ul>
+                        <li>Solicitar al usuario que pondere sobre la base de una escala proporcionada, algún tema en particular.</li>
+                        <li>Solicitar al usuario que pondere un conjunto de temas de una lista de temas favoritos.</li>
+                        <li>Presentar al usuario dos temas, y solicitarle que seleccione uno de ellos.</li>
+                        <li>Solicitar al usuario que cree una lista de temas de su preferencia.</li>
+                    </ul>
+                </div>
+
+                <div class="data-card">
+                    <h4>Recolección Implícita</h4>
+                    <ul>
+                        <li>Guardar un registro de los temas que el usuario ha visto en una tienda en línea.</li>
+                        <li>Analizar el número de visitas que recibe un artículo.</li>
+                        <li>Guardar un registro de los artículos que el usuario ha seleccionado.</li>
+                        <li>Obtener un listado de los artículos que el usuario ha seleccionado o visto en su computadora.</li>
+                        <li>Analizar las redes sociales de las que el usuario forma parte y de esta manera conocer sus gustos y preferencias.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h3 class="section-title">Funcionamiento de los Sistemas de Recomendación</h3>
+
+            <p>Los sistemas recomendadores comparan la colección de datos de un usuario con una otra colección similar y crean un listado de artículos y temas para recomendárselos al usuario. Una gran cantidad de ejemplos comerciales y no comerciales son listados en los sistemas de filtros colaborativos.</p>
+
+            <p>Montaner provee el primer resumen de sistemas recomendadores, y lo relaciona con los agentes inteligentes, luego Adomavicius provee un segundo resumen de sistemas recomendadores, y Herlocker muestra una descripción de técnicas de evaluación para los sistemas recomendadores.</p>
+
+            <p>Recientemente, un sistema recomendador ha sido introducido para una fábrica de ladrillos y torques basado en inferencias estadísticas en oposición a las técnicas de filtros colaborativos del comercio electrónico. Los sistemas recomendadores son una alternativa eficiente para la búsqueda de algoritmos que ayudan a los usuarios a descubrir artículos que no pueden ser encontrados por sí mismos. Suficientemente interesante, estos sistemas son usualmente implementados usando procesos de búsqueda indexando datos no tradicionales.</p>
+        </div>
+
+        <div class="algorithm-section">
+            <h3 class="section-title">Algoritmos de Sistemas de Recomendación</h3>
+
+            <p>Uno de los algoritmos más usado comúnmente en sistemas recomendadores es el Nearest Neighborhood. En una red social, un usuario particular usa un vecino con gustos e intereses similares que pueden ser encontrados calculándolos con la Pearson Correlation, colectando la data de preferencia de los primeros N-vecinos para un usuario en particular, (pesado por su similitud), la preferencia del usuario se puede predecir calculándola usando ciertas técnicas.</p>
+        </div>
+
+        <div class="future-section">
+            <h3 class="section-title">El Futuro de los Sistemas de Recomendación</h3>
+            
+            <p>El futuro de los sistemas de recomendación apunta hacia una personalización cada vez más precisa y contextual, aprovechando avances en inteligencia artificial y aprendizaje profundo para comprender mejor las intenciones y preferencias de los usuarios.</p>
+            
+            <p>La integración de múltiples fuentes de datos, incluyendo señales de comportamiento en tiempo real, datos biométricos y contexto ambiental, permitirá a los sistemas de recomendación adaptarse dinámicamente a los cambios en las preferencias y estados emocionales de los usuarios.</p>
+            
+            <p>Los sistemas de recomendación del futuro serán capaces de explicar sus sugerencias de manera transparente, construyendo confianza con los usuarios al mostrarles por qué se les recomiendan ciertos contenidos o productos, y permitiéndoles ajustar y refinar estas recomendaciones según sus preferencias.</p>
+            
+            <p>La ética y la privacidad jugarán un papel crucial en el desarrollo de estos sistemas, con un enfoque creciente en algoritmos que respeten la autonomía del usuario, eviten la creación de burbujas de filtro demasiado restrictivas y protejan la información personal mientras aún ofrecen valor relevante.</p>
+            
+            <p>Finalmente, la convergencia entre sistemas de recomendación y realidad aumentada/virtual abrirá nuevas posibilidades para experiencias de descubrimiento inmersivas, donde las recomendaciones se integrarán naturalmente en entornos físicos y digitales para crear experiencias de usuario más ricas y contextualmente relevantes.</p>
+        </div>
+    </div>
+
+    <script>
+        function redirectToHomepage() {
+            window.location.href = 'file:///C:/Users/UGI/Documents/IA/videojuegos.html';
+        }
+    </script>
+</body>
+</html>
